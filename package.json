@@ -1,15 +1,15 @@
 {
   "name": "bloog",
-  "description": "ai blog generator",
+  "description": "blogs by llm",
   "version": "1.0.0",
-  "main": "dist/index.cjs",
-  "module": "dist/index.mjs",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
   "exports": {
     "require": "./dist/index.cjs",
     "import": "./dist/index.mjs"
   },
   "bin": {
-    "bloog": "./dist/index.cjs"
+    "bloog": "dist/index.cjs"
   },
   "scripts": {
     "test": "echo \"No test specified\" && exit 0",
@@ -28,16 +28,19 @@
   ],
   "author": "Prajesh Pratap Singh <prajesh.eleven118@gmail.com> (https://pr4j3sh.github.io/pr4j3sh/)",
   "license": "MIT",
-  "homepage": "https://github.com/pr4j3sh/bloog#readme",
+  "homepage": "https://github.com/pr4j3sh/javascript#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pr4j3sh/bloog.git"
+    "url": "git+https://github.com/pr4j3sh/javascript.git"
   },
   "bugs": {
-    "url": "https://github.com/pr4j3sh/bloog/issues"
+    "url": "https://github.com/pr4j3sh/javascript/issues"
   },
   "devDependencies": {
     "esbuild": "^0.24.0",
     "nodemon": "^3.1.7"
+  },
+  "dependencies": {
+    "@pr4j3sh/ai": "^1.0.7"
   }
 }

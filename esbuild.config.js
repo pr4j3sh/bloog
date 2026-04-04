@@ -3,7 +3,7 @@ const esbuild = require("esbuild");
 try {
   esbuild.buildSync({
     entryPoints: ["index.js"],
-    outfile: "dist/index.cjs",
+    outfile: "./dist/index.cjs",
     format: "cjs",
     bundle: true,
     minify: true,
@@ -19,12 +19,12 @@ try {
 try {
   esbuild.buildSync({
     entryPoints: ["index.js"],
-    outfile: "dist/index.mjs",
+    outfile: "./dist/index.mjs",
     format: "esm",
     bundle: true,
     minify: true,
-    platform: "node",
-    target: ["node14"],
+    platform: "browser",
+    target: ["esnext"],
   });
   console.log("ESM build successful");
 } catch (err) {
